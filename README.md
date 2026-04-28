@@ -118,10 +118,9 @@ If you find this work useful for your research, please consider citing our paper
   title={GraphQWalk: Learning Structural Node Embeddings via Continuous Quantum Walk},
   author={Liu, Guojun and Zhao, Juanhong and Wei, Houzhou and Zhou, Zhengxiong and Song, Yunfei and Zhou, Xiaomei and Qi, Guangzhi},
   journal={IEEE Transactions on Network Science and Engineering},
-  year={2025},
-  volume={XX},
-  number={XX},
-  pages={XXXX-XXXX}
+  year={2026},
+  volume = {13},
+  pages = {4779--4796}
 }
 ```
 
